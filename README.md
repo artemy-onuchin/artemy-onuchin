@@ -3,7 +3,7 @@
 I'm a Frontend Developer based in Valencia, Spain, with 15+ years of experience in web development. My career has taken me from graphic and web design to frontend development and team leadership. Over the years, I've built websites, developed reusable UI components, worked on large-scale international platforms and led distributed development teams. My main areas of expertise are HTML, CSS, SCSS and responsive web development, with experience in Angular, React, JavaScript and TypeScript.
 <br>
 <br>
-📫 We'll be in touch **artemonuchin [at] gmail [dot] com**  or [LinkedIn](https://www.linkedin.com/in/artemy-onuchin/)
+📫 Get in touch **artemonuchin [at] gmail [dot] com**  or [LinkedIn](https://www.linkedin.com/in/artemy-onuchin/)
 
 ## 5 years in iGaming at BrainRocket
 In 2021, I moved to Cyprus to join BrainRocket as a Senior Markup Developer. Over the next five years, I worked on Angular-based iGaming platforms, developing responsive interfaces and reusable components for multiple international brands.
@@ -66,7 +66,7 @@ Over five years, I delivered around 50 websites, mostly on 1C-Bitrix. I worked d
 
 I got my start in graphic and multimedia design at local studios. I built some of my first websites and online stores with Joomla, wrote a small client feedback tool in PHP and eventually focused on HTML and CSS templates for 1C-Bitrix. That's where I discovered how much I enjoyed bringing my own designs to life in the browser.
 
-## I'm in social media
+## Find me online
 <a href="https://www.linkedin.com/in/artemii-onuchin/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/artemy-onuchin/" height="30" width="40" /></a>
 <a href="https://www.youtube.com/@jokerovich" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="youtube.com/@jokerovich" height="30" width="40" /></a>
 
@@ -79,7 +79,4 @@ I got my start in graphic and multimedia design at local studios. I built some o
 Russian – native  
 English – B1  
 Spanish – A1  
-
-I do not smoke. Not married. Have a driving license issued by the Republic of Cyprus
-<br>
 
