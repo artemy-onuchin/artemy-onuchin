@@ -1,95 +1,74 @@
-![](https://media-exp1.licdn.com/dms/image/C4E16AQEpol1Gok0pjg/profile-displaybackgroundimage-shrink_350_1400/0/1604038282686?e=1675296000&v=beta&t=F6ad-PxJzZD9XpFrIlOPpWinCGQ4YXCX0bgH8uzFae4)
+# Hi, I'm Artemy Onuchin 👋
 
-# Hi 👋, I'm Artemy Onuchin
+I'm a Frontend Developer based in Valencia, Spain, with 15+ years of experience in web development. My career has taken me from graphic and web design to frontend development and team leadership. Over the years, I've built websites, developed reusable UI components, worked on large-scale international platforms and led distributed development teams. My main areas of expertise are HTML, CSS, SCSS and responsive web development, with experience in Angular, React, JavaScript and TypeScript.
+<br>
+<br>
+📫 We'll be in touch **artemonuchin [at] gmail [dot] com**  or [LinkedIn](https://www.linkedin.com/in/artemy-onuchin/)
 
-I'm a Senior Markup Developer/Middle Frontend developer based in sunny Cyprus. At this moment i don't open for job offer, but if you have a good opportunity work in Austria/Germany i open to discuss.
-<br>
-<br>
-📫 We'll be in touch **artemonuchin [at] gmail [dot] com**
-<br>
-<p><img src="https://komarev.com/ghpvc/?username=artemy-onuchin" alt="artemy-onuchin" /></p>
+## 5 years in iGaming at BrainRocket
+In 2021, I moved to Cyprus to join BrainRocket as a Senior Markup Developer. Over the next five years, I worked on Angular-based iGaming platforms, developing responsive interfaces and reusable components for multiple international brands.
+
+In 2024, I took on a team leadership role, combining frontend development with technical management. I led a distributed team of up to nine developers, conducted over 100 technical interviews, mentored developers and coordinated production releases. I was also responsible for coordinating frontend development for three new brand launches.
+
+In 2026, my journey with BrainRocket brought me to Valencia, Spain.
 
 ## Egegesh
-I am proud to work on such a project as [EgeGesh](https://egegesh.ru/). This website is Live broadcast from the ski resort. The project is based on React, Redux, Express, Axios and with our desire to make a quality product demanded by the visitors of the resort. The project was completely developed by our team and I am proud that I had a hand in the creation of this service and in the design of some pages and as well as to improve the project.
+One of the projects I'm particularly proud of is [EgeGesh](https://egegesh.ru/), a website providing live webcam streams from Sheregesh, one of Siberia's most popular ski resorts.
+
+Our two-person development team built the platform using React, Redux, Express and Axios. This project marked an important step in my transition from markup development to frontend development with React.
+
+Alongside developing pages and reusable components, I contributed to the overall design of the website and independently designed and implemented the weather section, featuring weather forecasts and an interactive map displaying real-time temperature readings from sensors across the mountain.
+
+I'm proud to have been part of creating a service that helps skiers and snowboarders check conditions on the mountain before their visit.
 
 ## My tech stack
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=artemy-onuchin&show_icons=true&locale=en&layout=compact" alt="artemy-onuchin" />
 
-### Languages
-<a><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" title="html5" width="40" height="40"/></a>
-<a><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" title="css3" width="40" height="40"/></a>
-<a><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" title="sass" width="40" height="40"/></a>
-<a><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" title="javascript" width="40" height="40"/></a>
-<a><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" title="typescript" width="40" height="40"/></a>
+## Tools and technologies
 
-### Framework
-<a><img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" title="angular" width="40" height="40"/></a>
-<a><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" title="react" width="40" height="40"/></a>
-<a><img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" title="nextjs" width="40" height="40"/></a>
-<a><img src="https://www.vectorlogo.zone/logos/gatsbyjs/gatsbyjs-icon.svg" alt="gatsby" title="gatsby" width="40" height="40"/></a>
+| Area | What I use |
+| --- | --- |
+| UI development | HTML, CSS, SCSS, BEM, Flexbox, CSS Grid |
+| Frontend | JavaScript, TypeScript, Angular, React, Redux |
+| Design and collaboration | Figma, Jira, Confluence |
+| Development and releases | Git, Gulp, ESLint, Stylelint, GitLab CI/CD, Jenkins |
 
-### Libraries
-<a><img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" title="pug" width="40" height="40"/></a>
-<a><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" title="bootstrap" width="40" height="40"/></a>
-<a><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" title="tailwind" width="40" height="40"/></a>
-<a><img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" title="materialize" width="40" height="40"/></a>
+## My work
 
-### Tools
-<a><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" title="git" width="40" height="40"/></a>
-<a><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gulp/gulp-plain.svg" alt="gulp" title="gulp" width="40" height="40"/></a>
-<a><img src="https://cdn.worldvectorlogo.com/logos/webpack-icon.svg" alt="webpack" title="webpack" width="40" height="40"/></a>
-<a><img src="https://cdn.worldvectorlogo.com/logos/vitejs.svg" alt="vite" title="vite" width="40" height="40"/></a>
+### [BrainRocket](https://www.brainrocket.com/) · Team Lead
+*2024–2026 · Limassol, Cyprus → Valencia, Spain*
 
-### Software
-<a><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" title="figma" width="40" height="40"/></a>
-<a><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" title="photoshop" width="40" height="40"/></a>
-<a><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" title="illustrator" width="40" height="40"/></a>
-<a><img src="https://cdn.worldvectorlogo.com/logos/visual-studio-code-1.svg" alt="vs code" title="vs code" width="40" height="40"/></a>
-<a><img src="https://cdn.worldvectorlogo.com/logos/webstorm-icon.svg" alt="webstorm" title="webstorm" width="40" height="40"/></a>
-<a><img src="https://git-fork.com/images/logo.png" alt="git fork" title="git fork" width="40" height="40"/></a>
+In 2024, I took on a team lead role while continuing to work on Angular templates and SCSS. I led up to nine developers across three workstreams and coordinated the frontend work for three brand launches.
 
-### Services
-<a><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" title="firebase" width="40" height="40"/></a>
-<a><img src="https://cdn.worldvectorlogo.com/logos/gitlab-3.svg" alt="gitlab" title="gitlab" width="40" height="40"/></a>
-<a><img src="https://cdn.worldvectorlogo.com/logos/jira-3.svg" alt="jira" title="jira" width="40" height="40"/></a>
+Part of my job was helping people join the team and find their feet. I conducted over 100 technical interviews, wrote onboarding guides and mentored developers. I also reviewed code and coordinated production releases with product owners and QA engineers.
 
-### Have experience
-<a><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" title="linux" width="40" height="40"/></a>
-<a><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" title="nodejs" width="40" height="40"/></a>
-<a><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" title="mongodb" width="40" height="40"/></a>
-<a><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" title="mysql" width="40" height="40"/></a>
+### [BrainRocket](https://www.brainrocket.com/) · Senior Markup Developer
+*2021–2024 · Limassol, Cyprus*
 
-<br>
+I moved to Cyprus in 2021 to work on a shared Angular platform for several iGaming brands. Each brand had its own visual identity. My job was to turn Figma designs into responsive pages and adapt shared components so they worked across brands, browsers and screen sizes.
 
-## Work experience
+### [TransTeleCom](https://www.zsttk.ru/) · Markup Developer
+*2019–2021 · Novosibirsk, Russia*
 
-- Senior Markup Developer in [BrainRocket](https://www.brainrocket.com/) from july 2022 untill now  
+One project I'm particularly proud of is [EgeGesh](https://egegesh.ru/), a website with live webcam feeds from the Sheregesh ski resort in Siberia. There were two of us on the development team. I started with component layouts and gradually took on entire pages in React.
 
-  > Angular 13
+**I designed and built the weather section.** I wanted visitors to be able to check the temperature at different points on the mountain alongside the forecast. I built an interactive map and used React Hooks to fetch readings from mountain sensors through an API.
 
-- Middle Frontend Developer in [TransTeleCom](https://www.zsttk.ru/) fromt september 2019 to july 2022   
-  
-  > React, Vanilla JS
+I also designed and built an address lookup tool that let people check whether broadband was available at their home and see which plans they could get.
 
-- Fullstack developer in Freelance from october 2014 to september 2019  
-  
-  > php (1C-Bitrix/WordPress), Vanilla JS
-  
-- HTML developer in [Yca web](https://www.ycaweb.ru/) from february 2013 to september 2014
-  > php (1C-Bitrix), html/css/js
-  
-- HTML developer in [BizArt](http://biz-art.ru/) from november 2011 to january 2013
-  > php (Joomla), html/css/js
-  
-- Web designer in [Sobis Web](https://sobisweb.ru/) from august 2010 to october 2011
+### Freelance Web Developer
+*2014–2019 · Novosibirsk, Russia*
 
-<br>
-<br>
+Over five years, I delivered around 50 websites, mostly on 1C-Bitrix. I worked directly with clients from the first conversation through launch and ongoing support. For an online store, that could mean designing the storefront, importing the product catalogue, setting up payments and configuring the hosting.
+
+### Web Designer and Markup Developer
+*2008–2014 · Novosibirsk, Russia*
+
+I got my start in graphic and multimedia design at local studios. I built some of my first websites and online stores with Joomla, wrote a small client feedback tool in PHP and eventually focused on HTML and CSS templates for 1C-Bitrix. That's where I discovered how much I enjoyed bringing my own designs to life in the browser.
 
 ## I'm in social media
-<a href="https://linkedin.com/in/linkedin.com/in/artemy-onuchin/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/artemy-onuchin/" height="30" width="40" /></a>
-<a href="https://fb.com/facebook.com/artemyonuchin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="facebook.com/artemyonuchin" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/youtube.com/@jokerovich" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="youtube.com/@jokerovich" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/artemii-onuchin/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/artemy-onuchin/" height="30" width="40" /></a>
+<a href="https://www.youtube.com/@jokerovich" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="youtube.com/@jokerovich" height="30" width="40" /></a>
 
 <br>
 
@@ -103,7 +82,4 @@ Spanish – A1
 
 I do not smoke. Not married. Have a driving license issued by the Republic of Cyprus
 <br>
-
-### Do you like a coffe? I do!
-<a href="https://www.buymeacoffee.com/twy0voz"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="twy0voz" /></a>
 
