@@ -4,7 +4,7 @@
 
 **Open to Frontend Developer roles (Angular / React)**
 
-I'm a Frontend Developer based in Valencia, Spain, with 15+ years of experience in web development. My career has taken me from graphic and web design to frontend development and team leadership. Over the years, I've built websites, developed reusable UI components, worked on large-scale international platforms and led distributed development teams. My main areas of expertise are HTML, CSS, SCSS and responsive web development, with experience in Angular, React, JavaScript and TypeScript.
+I'm a Frontend Developer based in Valencia, Spain. My career has taken me from graphic and web design to frontend development and team leadership. Over the years, I've built websites, developed reusable UI components, worked on large-scale international platforms and led distributed development teams. My main areas of expertise are HTML, CSS, SCSS and responsive web development, with experience in Angular, React, JavaScript and TypeScript.
 
 Most of my personal projects are hosted on GitLab, while I use GitHub primarily for open-source projects. It's been a while since I last worked on one, so my public GitHub activity doesn't fully reflect my day-to-day development work.
 
@@ -17,7 +17,7 @@ In 2024, I took on a team leadership role, combining frontend development with t
 
 In 2026, my journey with BrainRocket brought me to Valencia, Spain.
 
-## Egegesh
+## EgeGesh
 One of the projects I'm particularly proud of is [EgeGesh](https://egegesh.ru/), a website providing live webcam streams from Sheregesh, one of Siberia's most popular ski resorts.
 
 Our two-person development team built the platform using React, Redux, Express and Axios. This project marked an important step in my transition from markup development to frontend development with React.
