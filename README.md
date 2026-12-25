@@ -38,23 +38,17 @@ I'm proud to have been part of creating a service that helps skiers and snowboar
 ### [BrainRocket](https://www.brainrocket.com/) · Team Lead
 *2024–2026 · Limassol, Cyprus → Valencia, Spain*
 
-In 2024, I took on a team lead role while continuing to work on Angular templates and SCSS. I led up to nine developers across three workstreams and coordinated the frontend work for three brand launches.
-
-Part of my job was helping people join the team and find their feet. I conducted over 100 technical interviews, wrote onboarding guides and mentored developers. I also reviewed code and coordinated production releases with product owners and QA engineers.
+Combined hands-on frontend development with team leadership, technical interviews, mentoring, code reviews and release coordination. Managed task prioritisation, sprint planning and collaboration with other engineering teams.
 
 ### [BrainRocket](https://www.brainrocket.com/) · Senior Markup Developer
 *2021–2024 · Limassol, Cyprus*
 
-I moved to Cyprus in 2021 to work on a shared Angular platform for several iGaming brands. Each brand had its own visual identity. My job was to turn Figma designs into responsive pages and adapt shared components so they worked across brands, browsers and screen sizes.
+Developed responsive, cross-browser interfaces and reusable UI components for Angular-based iGaming platforms. Translated Figma designs into production-ready interfaces using HTML, SCSS and TypeScript.
 
 ### [TransTeleCom](https://www.zsttk.ru/) · Markup Developer
 *2019–2021 · Novosibirsk, Russia*
 
-One project I'm particularly proud of is [EgeGesh](https://egegesh.ru/), a website with live webcam feeds from the Sheregesh ski resort in Siberia. There were two of us on the development team. I started with component layouts and gradually took on entire pages in React.
-
-**I designed and built the weather section.** I wanted visitors to be able to check the temperature at different points on the mountain alongside the forecast. I built an interactive map and used React Hooks to fetch readings from mountain sensors through an API.
-
-I also designed and built an address lookup tool that let people check whether broadband was available at their home and see which plans they could get.
+Developed React components and responsive interfaces for public-facing websites and internal corporate tools. Built a broadband availability checker, redesigned an internal corporate portal and contributed to the development of EgeGesh.
 
 ### Freelance Web Developer
 *2014–2019 · Novosibirsk, Russia*
